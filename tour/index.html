@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tour – yourband</title>
+<meta name="description" content="Official site of yourband.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a href="../">Home</a><a href="../tour/" aria-current="page">Tour</a><a href="../music/">Music</a><a href="../about/">About</a><a href="../mailing-list/">Mailing list</a>
+  </nav>
+
+  <section id="tour">
+    <h1 class="ptitle">On tour</h1>
+    <ul class="dates" id="dates"></ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 yourband. portfolio entry 4 me :3</p>
+    <p><a href="#">Back to top</a></p>
+  </footer>
+</div>
+<script>
+(function () {
+  var DATES = [
+    { d: "day", m: "month", venue: "venue", city: "city", sold: true },
+    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
+    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
+    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
+    { d: "day", m: "month", venue: "venue", city: "city", sold: true },
+    { d: "day", m: "month", venue: "venue", city: "city", url: "#" }
+  ];
+  function esc(s) { var d = document.createElement("div"); d.textContent = String(s); return d.innerHTML; }
+  document.getElementById("dates").innerHTML = DATES.map(function (x) {
+    var link = x.sold ? '<span class="tix sold">Sold out</span>' : '<a class="tix" href="' + esc(x.url) + '">Get tickets</a>';
+    return '<li class="date"><div class="day">' + esc(x.d) + ' ' + esc(x.m) + '<small>2027</small></div>' +
+      '<div class="where"><b>' + esc(x.venue) + '</b><span>' + esc(x.city) + '</span></div>' + link + '</li>';
+  }).join("");
+})();
+</script>
+</body>
+</html>

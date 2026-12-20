@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mailing list – yourband</title>
+<meta name="description" content="Official site of yourband.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a href="../">Home</a><a href="../tour/">Tour</a><a href="../music/">Music</a><a href="../about/">About</a><a href="../mailing-list/" aria-current="page">Mailing list</a>
+  </nav>
+
+  <section id="list">
+    <h1 class="ptitle">Join the mailing list</h1>
+    <form id="form">
+      <label for="email">Get tour dates and new songs before anyone else.</label>
+      <input id="email" type="email" required placeholder="you@example.com" autocomplete="email">
+      <button class="btn" type="submit">Sign me up</button>
+      <p class="ok" id="ok" role="status" hidden></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 yourband. portfolio entry 4 me :3</p>
+    <p><a href="#">Back to top</a></p>
+  </footer>
+</div>
+<script>
+(function () {
+  document.getElementById("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var ok = document.getElementById("ok");
+    ok.textContent = "You just made the list!";
+    ok.hidden = false;
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>
