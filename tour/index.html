@@ -37,11 +37,11 @@
 (function () {
   var DATES = [
     { d: "day", m: "month", venue: "venue", city: "city", sold: true },
-    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
-    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
-    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
+    { d: "day", m: "month", venue: "venue", city: "city", url: "https://pastel-bunni.github.io" },
+    { d: "day", m: "month", venue: "venue", city: "city", url: "https://pastel-bunni.github.io" },
+    { d: "day", m: "month", venue: "venue", city: "city", url: "https://pastel-bunni.github.io" },
     { d: "day", m: "month", venue: "venue", city: "city", sold: true },
-    { d: "day", m: "month", venue: "venue", city: "city", url: "#" }
+    { d: "day", m: "month", venue: "venue", city: "city", url: "https://pastel-bunni.github.io" }
   ];
   function esc(s) { var d = document.createElement("div"); d.textContent = String(s); return d.innerHTML; }
   document.getElementById("dates").innerHTML = DATES.map(function (x) {
