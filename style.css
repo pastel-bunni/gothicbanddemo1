@@ -35,7 +35,7 @@ h2,.ptitle{font-family:"UnifrakturCook",serif;font-weight:700;font-size:clamp(2.
 .rec{margin:0}
 .sleeve{display:block;width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--silver);background:#1a1214}
 .rec:nth-child(1) .sleeve{transform:rotate(-1.5deg)}
-.rec:nth-child(3) .sleeve{transform:rotate(1deg)}
+.rec:nth-child(3) .sleeve{transform:rotate(1.5deg)}
 .rec figcaption{margin-top:12px}
 .rec b{display:block;font-size:1.35rem}
 .rec span{color:var(--silver)}
@@ -92,4 +92,4 @@ footer{text-align:center}
 .socials{justify-content:center}
 
 .band li:nth-child(1){transform:rotate(-1.5deg)}
-.band li:nth-child(4){transform:rotate(1deg)}
+.band li:nth-child(4){transform:rotate(1.5deg)}
