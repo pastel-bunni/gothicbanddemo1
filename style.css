@@ -42,7 +42,10 @@ h2,.ptitle{font-family:"UnifrakturCook",serif;font-weight:700;font-size:clamp(2.
 
 .about{max-width:60ch;margin:0}
 .band{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px 0 0;padding:0;list-style:none}
-.band li{border:1px solid var(--line);padding:14px 12px;color:var(--silver)}
+.band li{border:1px solid var(--line);color:var(--silver)}
+.band img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-bottom:1px solid var(--line);background:#1a1214}
+.who{padding:12px}
+.bandphoto{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--silver);background:#1a1214;margin:30px 0 0}
 .band b{display:block;font-size:1.4rem;color:var(--bone)}
 
 form{display:flex;flex-wrap:wrap;gap:12px;max-width:520px}
