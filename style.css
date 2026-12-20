@@ -79,3 +79,8 @@ footer p{margin:4px 0}
   .latest img{max-width:300px}
   .news li{grid-template-columns:90px 1fr;gap:10px}
 }
+
+.socials{display:flex;flex-wrap:wrap;gap:18px 26px;margin:0 0 24px;padding:0;list-style:none;font-size:1.05rem}
+.socials a{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none}
+.socials img{display:block;width:72px;height:54px;object-fit:cover;border:1px solid var(--silver);background:#1a1214}
+.socials a:hover span{color:var(--bone);text-decoration:underline}
