@@ -8,119 +8,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<style>
-:root{--black:#0b0809;--blood:#a3122a;--bone:#e4dccd;--silver:#8d8b94;--line:#3b2a2f}
-*,*::before,*::after{box-sizing:border-box}
-html{background:var(--black);scroll-behavior:smooth}
-body{margin:0;color:var(--bone);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;line-height:1.55;background:var(--black);
-  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--blood);outline-offset:3px}
-.wrap{max-width:900px;margin:0 auto;padding:0 24px}
-nav{display:flex;gap:24px;padding:22px 0;font-size:1.15rem}
-nav a{color:var(--silver)}
-nav a:hover{color:var(--bone)}
-
-.hero{padding:40px 0 70px}
-.mark{font-family:"UnifrakturCook","Old English Text MT",serif;font-weight:700;margin:0;line-height:.95;color:var(--bone);
-  font-size:clamp(4.5rem,19vw,11rem);transform:rotate(-2deg);transform-origin:left bottom}
-.tag{margin:26px 0 28px;max-width:32ch;font-size:1.5rem}
-.btn{display:inline-block;color:var(--bone);background:var(--black);border:2px solid var(--blood);padding:9px 24px;font:inherit;font-size:1.15rem;cursor:pointer}
-.btn:hover{background:var(--blood)}
-
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-family:"UnifrakturCook",serif;font-weight:700;font-size:clamp(2.2rem,6vw,3rem);margin:0 0 24px;color:var(--bone);line-height:1}
-
-.dates{list-style:none;margin:0;padding:0}
-.date{display:grid;grid-template-columns:130px 1fr auto;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.day{font-size:1.4rem;font-weight:700;color:var(--blood)}
-.day small{display:block;font-size:1rem;font-weight:400;color:var(--silver)}
-.where b{display:block;font-size:1.35rem}
-.where span{color:var(--silver)}
-.tix{border:1px solid var(--blood);padding:4px 16px;white-space:nowrap;text-decoration:none}
-.tix:hover{background:var(--blood)}
-.sold{border-color:var(--line);color:#6d6a75;text-decoration:line-through;pointer-events:none}
-
-.records{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.rec{margin:0}
-.sleeve{display:block;width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--silver);background:#1a1214}
-.rec:nth-child(1) .sleeve{transform:rotate(-1.5deg)}
-.rec:nth-child(3) .sleeve{transform:rotate(1deg)}
-.rec figcaption{margin-top:12px}
-.rec b{display:block;font-size:1.35rem}
-.rec span{color:var(--silver)}
-
-.about{max-width:60ch;margin:0}
-.band{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px 0 0;padding:0;list-style:none}
-.band li{border:1px solid var(--line);padding:14px 12px;color:var(--silver)}
-.band b{display:block;font-size:1.4rem;color:var(--bone)}
-
-form{display:flex;flex-wrap:wrap;gap:12px;max-width:520px}
-label{flex-basis:100%}
-input{flex:1 1 240px;font:inherit;padding:9px 12px;border:1px solid var(--silver);border-radius:0;background:var(--black);color:var(--bone)}
-input::placeholder{color:#6d6a75}
-.ok{flex-basis:100%;margin:0;color:var(--blood)}
-footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--silver);font-size:1.05rem}
-footer p{margin:4px 0}
-
-@media (max-width:760px){
-  .records{grid-template-columns:1fr;max-width:340px}
-  .band{grid-template-columns:repeat(2,1fr)}
-  .date{grid-template-columns:90px 1fr;gap:10px}
-  .tix{grid-column:1/-1;text-align:center}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <nav aria-label="Main">
-    <a href="#tour">Tour</a><a href="#music">Music</a><a href="#about">About</a><a href="#list">Mailing list</a>
+    <a href="./" aria-current="page">Home</a><a href="tour/">Tour</a><a href="music/">Music</a><a href="about/">About</a><a href="mailing-list/">Mailing list</a>
   </nav>
 
   <header class="hero">
-    <h1 class="mark">yourband</h1>
+    <h1 class="mark"><img class="logo" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200'%3E%3Crect width='600' height='200' fill='%231a1214'/%3E%3Cpath d='M0 0L600 200M600 0L0 200' stroke='%234a3a3f' stroke-width='3'/%3E%3Ctext x='300' y='108' text-anchor='middle' font-family='Georgia,serif' font-size='32' fill='%238d8b94'%3EBand logo%3C/text%3E%3C/svg%3E" alt="yourband"></h1>
     <p class="tag"></p>
-    <a class="btn" href="#tour">See tour dates</a>
+    <a class="btn" href="tour/">See tour dates</a>
   </header>
-
-  <section id="tour">
-    <h2>On tour</h2>
-    <ul class="dates" id="dates"></ul>
-  </section>
-
-  <section id="music">
-    <h2>Music</h2>
-    <div class="records">
-      <figure class="rec"><img class="sleeve" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%231a1214'/%3E%3Cpath d='M0 0L400 400M400 0L0 400' stroke='%234a3a3f' stroke-width='3'/%3E%3Ctext x='200' y='208' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%238d8b94'%3EAlbum cover%3C/text%3E%3C/svg%3E" alt="Album cover placeholder">
-         <figcaption><b>Album</b><span>2026</span></figcaption></figure>
-      <figure class="rec"><img class="sleeve" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%231a1214'/%3E%3Cpath d='M0 0L400 400M400 0L0 400' stroke='%234a3a3f' stroke-width='3'/%3E%3Ctext x='200' y='208' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%238d8b94'%3EAlbum cover%3C/text%3E%3C/svg%3E" alt="Album cover placeholder">
-         <figcaption><b>Album</b><span>2026</span></figcaption></figure>
-      <figure class="rec"><img class="sleeve" src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect width='400' height='400' fill='%231a1214'/%3E%3Cpath d='M0 0L400 400M400 0L0 400' stroke='%234a3a3f' stroke-width='3'/%3E%3Ctext x='200' y='208' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%238d8b94'%3EAlbum cover%3C/text%3E%3C/svg%3E" alt="Album cover placeholder">
-         <figcaption><b>Album</b><span>2026</span></figcaption></figure>
-    </div>
-  </section>
-
-  <section id="about">
-    <h2>About</h2>
-    <p class="about">yourband about section.</p>
-    <ul class="band">
-      <li><b>Steve1</b>instrument</li>
-      <li><b>Steve2</b>instrument</li>
-      <li><b>Steve3</b>instrument</li>
-      <li><b>Steve4</b>instrument</li>
-    </ul>
-  </section>
-
-  <section id="list">
-    <h2>Join the mailing list</h2>
-    <form id="form">
-      <label for="email">Get tour dates and new songs before anyone else.</label>
-      <input id="email" type="email" required placeholder="you@example.com" autocomplete="email">
-      <button class="btn" type="submit">Sign me up</button>
-      <p class="ok" id="ok" role="status" hidden></p>
-    </form>
-  </section>
 
   <footer>
     <p>&copy; 2026 yourband. portfolio entry 4 me :3</p>
@@ -128,31 +28,5 @@ footer p{margin:4px 0}
   </footer>
 </div>
 
-<script>
-(function () {
-  var DATES = [
-    { d: "day", m: "month", venue: "venue", city: "city", sold: true },
-    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
-    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
-    { d: "day", m: "month", venue: "venue", city: "city", url: "#" },
-    { d: "day", m: "month", venue: "venue", city: "city", sold: true },
-    { d: "day", m: "month", venue: "venue", city: "city", url: "#" }
-  ];
-  function esc(s) { var d = document.createElement("div"); d.textContent = String(s); return d.innerHTML; }
-  document.getElementById("dates").innerHTML = DATES.map(function (x) {
-    var link = x.sold ? '<span class="tix sold">Sold out</span>' : '<a class="tix" href="' + esc(x.url) + '">Get tickets</a>';
-    return '<li class="date"><div class="day">' + esc(x.d) + ' ' + esc(x.m) + '<small>2027</small></div>' +
-      '<div class="where"><b>' + esc(x.venue) + '</b><span>' + esc(x.city) + '</span></div>' + link + '</li>';
-  }).join("");
-
-  document.getElementById("form").addEventListener("submit", function (e) {
-    e.preventDefault();
-    var ok = document.getElementById("ok");
-    ok.textContent = "You just made the list!";
-    ok.hidden = false;
-    this.reset();
-  });
-})();
-</script>
 </body>
 </html>
