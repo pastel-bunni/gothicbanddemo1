@@ -90,3 +90,6 @@ footer p{margin:4px 0}
 
 footer{text-align:center}
 .socials{justify-content:center}
+
+.band li:nth-child(1){transform:rotate(-1.5deg)}
+.band li:nth-child(4){transform:rotate(1deg)}
