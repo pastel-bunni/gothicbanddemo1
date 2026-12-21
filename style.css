@@ -93,3 +93,25 @@ footer{text-align:center}
 
 .band li:nth-child(1){transform:rotate(-1.5deg)}
 .band li:nth-child(4){transform:rotate(1.5deg)}
+
+.rec,.band li,.latest img,.socials a,.btn,.tix{transition:scale .3s ease,background .25s,color .25s}
+@media (hover:hover){
+  .rec:hover,.band li:hover,.latest img:hover,.socials a:hover{scale:.96}
+  .btn:hover,.tix:hover{scale:.94}
+}
+.btn:active,.tix:active{scale:.92}
+
+nav a{position:relative;text-decoration:none;padding:2px 0;transition:color .25s}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:var(--blood);scale:0 1;transition:scale .35s ease}
+nav a:hover::after,nav a:focus-visible::after,nav a[aria-current]::after{scale:1 1}
+
+@view-transition{navigation:auto}
+nav{view-transition-name:nav}
+::view-transition-old(root){animation:fade-out .25s ease both}
+::view-transition-new(root){animation:fade-in .45s ease both}
+@keyframes fade-out{to{opacity:0}}
+@keyframes fade-in{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  .rec,.band li,.latest img,.socials a,.btn,.tix,nav a,nav a::after{transition:none}
+}
