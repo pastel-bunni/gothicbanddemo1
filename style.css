@@ -115,3 +115,6 @@ nav{view-transition-name:nav}
   @view-transition{navigation:none}
   .rec,.band li,.latest img,.socials a,.btn,.tix,nav a,nav a::after{transition:none}
 }
+
+html{background-color:#0d0204;background-image:radial-gradient(ellipse at center,#4f0000 0%,#2e0000 50%,#0d0204 100%);background-repeat:no-repeat;background-size:cover;background-attachment:fixed}
+body{background:transparent}
