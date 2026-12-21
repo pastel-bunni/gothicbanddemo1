@@ -1,4 +1,3 @@
-/* Scroll pop-up: things spring up into place as they enter the screen. */
 (function () {
   if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var SEL = ".mark,.tag,.hero .btn,h2,.ptitle,.latest,.date,.news li,.rec,.band li,.bandphoto,.about,.socials li,form,footer p";
